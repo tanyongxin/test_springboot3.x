@@ -12,4 +12,12 @@ public class TestController {
     public String test(){
         return "success";
     }
+
+
+    @RequestMapping("/test_a_branch")
+    public String testABranch(){
+        return "success";
+    }
+
+
 }
